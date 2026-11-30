@@ -271,6 +271,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-11-25,5.8825,0.02519999999999989,6.940934790117614,9.25688601623298,%,,5.61297,1.3598128287870979,Normal,Alta
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-11-26,5.7446,-0.13790000000000013,7.68567465227008,6.987745371922394,%,,5.63347,0.588337226269087,Normal,Alta
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-11-27,5.543,-0.2016,3.762635716959939,3.6268461394653118,%,,5.6435200000000005,-0.5660791496141007,Normal,Alta
+1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-11-30,5.5501,0.00709999999999944,2.3777023537224107,4.055270163860647,%,,5.664468421052632,-0.7020855166976979,Normal,Alta
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2023-11-01,0.59,,,,p.p.,,,,,
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2023-12-01,0.74,0.15000000000000002,0.15000000000000002,,p.p.,,,,,Alta
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-01-01,0.07,-0.6699999999999999,-0.6699999999999999,,p.p.,,,,,Queda
@@ -1517,6 +1518,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-07-01,69.11,0.6200000000000045,0.6200000000000045,5.700000000000003,p.p.,,,,,Alta
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-08-01,69.32,0.20999999999999375,0.20999999999999375,5.269999999999996,p.p.,,,,,Alta
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-09-01,70.0,0.6800000000000068,0.6800000000000068,5.430000000000007,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-10-01,69.7,-0.29999999999999716,-0.29999999999999716,5.010000000000005,p.p.,,,,,Queda
 13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2023-11-01,4.68,,,,p.p.,,,,,
 13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2023-12-01,4.62,-0.05999999999999961,-0.05999999999999961,,p.p.,,,,,Queda
 13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-01-01,4.51,-0.11000000000000032,-0.11000000000000032,,p.p.,,,,,Queda
@@ -1824,6 +1826,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-24,361903.0,-1050.0,-0.7857027324142174,0.8176216264402347,%,,365023.1,-1.854967728066035,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-25,361634.0,-269.0,-0.8917804915480887,0.5390678213486488,%,,364860.4,-1.748500187507684,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-26,362498.0,864.0,-0.6819420965678225,0.6499943080378934,%,,364735.95,-1.1663756204075892,Normal,Queda
+13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-27,362303.0,-195.0,-0.6136500795523081,0.5877518837489548,%,,364624.1,-1.1637778824137504,Normal,Queda
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-11-01,73.32,,,,p.p.,,,,,
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-12-01,73.83,0.5100000000000051,0.5100000000000051,,p.p.,,,,,Alta
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-01-01,74.47,0.6400000000000006,0.6400000000000006,,p.p.,,,,,Alta
@@ -1859,6 +1862,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-07-01,82.55,0.5999999999999943,0.5999999999999943,5.3799999999999955,p.p.,,,,,Alta
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-08-01,82.93,0.38000000000000966,0.38000000000000966,5.6200000000000045,p.p.,,,,,Alta
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-09-01,82.95,0.01999999999999602,0.01999999999999602,5.109999999999999,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-10-01,83.7,0.75,0.75,5.409999999999997,p.p.,,,,,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2025-10-27,6.2519,,,,%,,,,Normal,
 21620,euro_venda,Euro (venda),R$,price,daily,4,2025-10-28,6.2585,0.006599999999999717,,,%,,,,Normal,
 21620,euro_venda,Euro (venda),R$,price,daily,4,2025-10-29,6.2292,-0.029300000000000104,,,%,,,,Normal,
@@ -2131,6 +2135,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-11-25,6.4395,0.014699999999999491,4.756714548323604,3.4557547715442283,%,,6.22007,1.3000690700410014,Normal,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-11-26,6.3023,-0.1372,6.033278933997344,1.292209775149078,%,,6.238,0.41092114689037906,Normal,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-11-27,6.0634,-0.2389000000000001,1.9093078758949833,-2.217420051927954,%,,6.2436799999999995,-1.2242645728098125,Normal,Alta
+21620,euro_venda,Euro (venda),R$,price,daily,4,2026-11-30,6.0379,-0.025500000000000078,-0.2082472522932144,-2.460340538270178,%,,6.255905263157895,-1.5540519970393372,Normal,Queda
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2023-11-01,103.63572,,,,%,,,,,
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2023-12-01,104.92651,1.290789999999987,1.2455068580601303,,%,,,,,Alta
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-01-01,104.46565,-0.4608599999999967,-0.43922169907300024,,%,,,,,Queda
