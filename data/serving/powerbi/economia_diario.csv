@@ -309,8 +309,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-09-01,1.57,1.79,1.79,1.1500000000000001,p.p.,3.3483781728321116,,,,Alta
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-10-01,1.47,-0.10000000000000009,-0.10000000000000009,1.83,p.p.,5.2464866840352675,,,,Queda
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-11-01,1.24,-0.22999999999999998,-0.22999999999999998,0.97,p.p.,6.264628621638879,,,,Queda
-432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-11-26,12.25,,,,p.p.,,,,,
-432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-11-27,12.25,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-11-27,12.25,,,,p.p.,,,,,
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-11-28,12.25,0.0,,,p.p.,,,,,
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-11-29,12.25,0.0,,,p.p.,,,,,
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-11-30,12.25,0.0,,,p.p.,,,,,
@@ -339,7 +338,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-23,11.75,0.0,,,p.p.,,,,,
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-24,11.75,0.0,,,p.p.,,,,,
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-25,11.75,0.0,,,p.p.,,,,,
-432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-26,11.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-26,11.75,0.0,,,p.p.,,,,,
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-27,11.75,0.0,-0.5,,p.p.,,,,,Queda
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-28,11.75,0.0,-0.5,,p.p.,,,,,Queda
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-29,11.75,0.0,-0.5,,p.p.,,,,,Queda
@@ -675,7 +674,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-23,11.25,0.0,0.5,,p.p.,,,,,Alta
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-24,11.25,0.0,0.5,,p.p.,,,,,Alta
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-25,11.25,0.0,0.5,,p.p.,,,,,Alta
-432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-26,11.25,0.0,0.5,-1.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-26,11.25,0.0,0.5,,p.p.,,,,,Alta
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-27,11.25,0.0,0.5,-1.0,p.p.,,,,,Alta
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-28,11.25,0.0,0.5,-1.0,p.p.,,,,,Alta
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-29,11.25,0.0,0.5,-1.0,p.p.,,,,,Alta
@@ -1410,6 +1409,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-28,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-29,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
 432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-30,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-01,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
 433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2023-11-01,0.28,,,,p.p.,,,,,
 433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2023-12-01,0.56,0.28,0.28,,p.p.,,,,,Alta
 433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-01-01,0.42,-0.14000000000000007,-0.14000000000000007,,p.p.,,,,,Queda
@@ -1827,6 +1827,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-25,361634.0,-269.0,-0.8917804915480887,0.5390678213486488,%,,364860.4,-1.748500187507684,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-26,362498.0,864.0,-0.6819420965678225,0.6499943080378934,%,,364735.95,-1.1663756204075892,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-27,362303.0,-195.0,-0.6136500795523081,0.5877518837489548,%,,364624.1,-1.1637778824137504,Normal,Queda
+13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-11-30,359797.0,-2506.0,-1.4306104613732384,-0.2165966864312252,%,,364320.2105263158,-1.951861748673111,Normal,Queda
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-11-01,73.32,,,,p.p.,,,,,
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-12-01,73.83,0.5100000000000051,0.5100000000000051,,p.p.,,,,,Alta
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-01-01,74.47,0.6400000000000006,0.6400000000000006,,p.p.,,,,,Alta
