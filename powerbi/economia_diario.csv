@@ -272,6 +272,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-04,5.6934,0.08689999999999998,3.9358866698309347,7.520018129626815,%,,5.672061904761905,0.14533635254883537,Normal,Alta
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-07,5.6706,-0.022799999999999265,3.0774544198644005,6.181069188278254,%,,5.691025000000001,-0.1503428011357921,Normal,Alta
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-08,5.7726,0.10199999999999942,4.931561630887238,6.409334734280803,%,,5.694909523809524,0.5814833068677319,Normal,Alta
+1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-09,5.6853,-0.08729999999999993,3.0954194320530926,4.183617372182513,%,,5.703038095238095,-0.1395334102264159,Normal,Alta
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2023-12-01,0.74,,,,p.p.,,,,,
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-01-01,0.07,-0.6699999999999999,-0.6699999999999999,,p.p.,,,,,Queda
 189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-02-01,-0.52,-0.5900000000000001,-0.5900000000000001,,p.p.,,,,,Queda
@@ -1823,6 +1824,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-03,357938.0,371.0,-1.9917198777696266,-0.8001108570636739,%,,363401.90476190473,-1.7628381102044957,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-04,358464.0,526.0,-2.421868407370409,-0.628446127446769,%,,362978.2380952381,-1.4380775035789732,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-07,358773.0,309.0,-2.3486535184892854,-0.5289993096392664,%,,362302.45,-1.2080641963053875,Normal,Queda
+13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-08,359067.0,294.0,-2.268632179465546,-0.2189770879937769,%,,362148.38095238095,-1.050296363479124,Normal,Queda
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-12-01,73.83,,,,p.p.,,,,,
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-01-01,74.47,0.6400000000000006,0.6400000000000006,,p.p.,,,,,Alta
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-02-01,74.81,0.3400000000000034,0.3400000000000034,,p.p.,,,,,Alta
@@ -2131,6 +2133,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-04,6.1716,0.10379999999999967,0.30066145520144527,-0.14238560610964068,%,,6.234400000000001,-0.422973483767152,Normal,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-07,6.1605,-0.011099999999999888,0.4975530179445409,-0.947036691642289,%,,6.24109,-0.5395569277425538,Normal,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-08,6.2771,0.11660000000000004,2.399673735725938,-0.44566389646640836,%,,6.242804761904761,0.23523199809194914,Normal,Alta
+21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-09,6.185,-0.09210000000000029,0.19601807902280832,-2.5170614843885497,%,,6.243380952380952,-0.4011696708692015,Normal,Alta
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2023-12-01,104.92651,,,,%,,,,,
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-01-01,104.46565,-0.4608599999999967,-0.43922169907300024,,%,,,,,Queda
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-02-01,104.64558,0.1799299999999988,0.17223843435616448,,%,,,,,Alta
