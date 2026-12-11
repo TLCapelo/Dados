@@ -1444,6 +1444,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-08-01,-0.32,-0.39,-0.39,-0.21000000000000002,p.p.,4.223452737068278,,,,Queda
 433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-09-01,0.82,1.14,1.14,0.33999999999999997,p.p.,4.576119675071877,,,,Alta
 433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-10-01,0.14,-0.6799999999999999,-0.6799999999999999,0.05000000000000002,p.p.,4.628360717970881,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-11-01,0.36,0.21999999999999997,0.21999999999999997,0.18,p.p.,4.8163533804706615,,,,Alta
 4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2023-12-01,11.87,,,,p.p.,,,,,
 4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-01-01,11.65,-0.21999999999999886,-0.21999999999999886,,p.p.,,,,,Queda
 4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-02-01,11.15,-0.5,-0.5,,p.p.,,,,,Queda
@@ -1551,6 +1552,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-08-01,4.22,-0.22000000000000064,-0.22000000000000064,-0.9100000000000001,p.p.,,,,,Queda
 13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-09-01,4.58,0.3600000000000003,0.3600000000000003,-0.5899999999999999,p.p.,,,,,Alta
 13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-10-01,4.63,0.04999999999999982,0.04999999999999982,-0.04999999999999982,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-11-01,4.82,0.1900000000000004,0.1900000000000004,0.3600000000000003,p.p.,,,,,Alta
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2025-11-06,358199.0,,,,%,,,,Normal,
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2025-11-07,358544.0,345.0,,,%,,,,Normal,
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2025-11-10,358906.0,362.0,,,%,,,,Normal,
@@ -1823,6 +1825,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-07,358773.0,309.0,-2.3486535184892854,-0.5289993096392664,%,,362302.45,-1.208064196305358,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-08,359067.0,294.0,-2.268632179465546,-0.2189770879937769,%,,362148.38095238095,-1.0502963634790998,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-09,359397.0,330.0,-2.317332702766617,-0.18746250749850368,%,,361742.38095238095,-0.8774039119915478,Normal,Queda
+13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-10,356843.0,-2554.0,-2.588146012819248,-0.8816250343733789,%,,361290.90476190473,-1.6713852614537867,Normal,Queda
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-12-01,73.83,,,,p.p.,,,,,
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-01-01,74.47,0.6400000000000006,0.6400000000000006,,p.p.,,,,,Alta
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-02-01,74.81,0.3400000000000034,0.3400000000000034,,p.p.,,,,,Alta
@@ -2131,40 +2134,42 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-08,6.2771,0.11660000000000004,2.399673735725938,-0.44566389646640836,%,,6.242804761904763,0.2352319980919387,Normal,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-09,6.185,-0.09210000000000029,0.19601807902280832,-2.5170614843885497,%,,6.243380952380952,-0.40116967086920446,Normal,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-10,6.1816,-0.0033999999999991815,-0.7848487280314509,-2.8325316734257533,%,,6.241052380952381,-0.4068368960964952,Normal,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2023-12-01,104.92651,,,,%,,,,,
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-01-01,104.46565,-0.4608599999999967,-0.43922169907300024,,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-02-01,104.64558,0.1799299999999988,0.17223843435616448,,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-03-01,104.65885,0.013270000000005666,0.012680898705896837,,%,,,,,Estavel
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-04-01,104.56964,-0.08920999999999424,-0.08523884984403818,,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-05-01,105.56018,0.9905399999999958,0.947253906583212,,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-06-01,106.4975,0.9373199999999997,0.8879484669313653,,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-07-01,106.99461,0.49710999999999217,0.46678091034999536,,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-08-01,107.16064,0.16603000000000634,0.15517604111086047,,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-09-01,108.11385,0.9532099999999986,0.8895150308919408,,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-10-01,108.31094,0.19709000000000287,0.18229856766733832,,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-11-01,108.0559,-0.25504000000000815,-0.23547021196567153,,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-12-01,107.39754,-0.6583599999999876,-0.609277235208805,2.3550101876065543,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-01-01,108.05569,0.658149999999992,0.6128166436586868,3.4365746061025826,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-02-01,108.549,0.49331000000000813,0.45653310806679226,3.730133656863499,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-03-01,109.98458,1.4355799999999874,1.3225179412062582,5.088657098754656,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-04-01,109.47447,-0.5101099999999974,-0.4638013801571028,4.690491427530974,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-05-01,108.84792,-0.6265499999999946,-0.5723252188386874,3.1145646019171247,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-06-01,108.73331,-0.11460999999999899,-0.10529369784925136,2.0994013943989254,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-07-01,108.50375,-0.22956000000000643,-0.21112205634133963,1.4104822663496774,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-08-01,108.79715,0.29340000000000543,0.2704054007349965,1.5271558661837048,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-09-01,108.83935,0.04219999999999402,0.03878778074608569,0.6710518587581538,%,,,,,Estavel
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-10-01,108.80648,-0.03287000000000262,-0.03020047436887996,0.45751611056092933,%,,,,,Estavel
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-11-01,109.30706,0.5005800000000136,0.46006451086371136,1.157882170247082,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-12-01,109.5148,0.20773999999998694,0.19005176792787903,1.9714231815737948,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-01-01,110.205,0.6902000000000044,0.6302344523297254,1.9890761883987862,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-02-01,110.85559,0.6505900000000082,0.5903452656413233,2.1249297552257573,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-03-01,110.64977,-0.20582000000000278,-0.18566497187918474,0.6048029641973596,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-04-01,111.01392,0.3641499999999951,0.3291014522669,1.406218271712123,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-05-01,111.27562,0.2617000000000047,0.23573620317163257,2.230359569571938,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-06-01,110.31795,-0.9576700000000073,-0.860628770255345,1.4573638933644162,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-07-01,109.91887,-0.3990799999999979,-0.3617543654500399,1.3042129880303621,%,,,,,Queda
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-08-01,110.04903,0.1301600000000036,0.11841460888379896,1.1506551412422183,%,,,,,Alta
-24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-09-01,109.77734,-0.27169000000000665,-0.2468808675551326,0.8618114680030597,%,,,,,Queda
+21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-11,6.1901,0.00849999999999973,0.3355269556196694,-2.90648429902437,%,,6.242038095238095,-0.35648538045225375,Normal,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2023-12-01,104.95908,,,,%,,,,,
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-01-01,104.48547,-0.47360999999999365,-0.4512329948013982,,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-02-01,104.64147,0.1559999999999917,0.1493030562048414,,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-03-01,104.64237,0.0009000000000014552,0.0008600796605806593,,%,,,,,Estavel
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-04-01,104.55145,-0.090919999999997,-0.08688641130738528,,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-05-01,105.44152,0.8900699999999944,0.8513224828541333,,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-06-01,106.49502,1.0534999999999997,0.999132030721861,,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-07-01,106.99748,0.5024599999999992,0.47181548958814545,,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-08-01,107.16962,0.17213999999999885,0.16088229367645646,,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-09-01,108.13086,0.9612400000000036,0.8969332913562722,,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-10-01,108.36382,0.2329600000000056,0.2154426590152081,,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-11-01,108.10252,-0.26130000000000564,-0.24113214170560227,,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-12-01,107.45389,-0.6486299999999972,-0.6000137647114934,2.3769358496663617,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-01-01,108.13993,0.6860400000000055,0.6384505949482255,3.497577222938264,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-02-01,108.59892,0.45899,0.42444081478507645,3.781913614172283,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-03-01,110.00371,1.4047899999999913,1.2935579838178723,5.123488697742595,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-04-01,109.48155,-0.5221599999999995,-0.474674899601113,4.715477403708879,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-05-01,108.68634,-0.7952099999999973,-0.7263415616603819,3.0773645903435343,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-06-01,108.74225,0.05590999999999724,0.051441607105351395,2.1101737902861517,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-07-01,108.48781,-0.25444000000000244,-0.23398449084877093,1.3928645796144057,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-08-01,108.77448,0.28667000000000087,0.26424166917924374,1.497495278979244,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-09-01,108.81996,0.045479999999997744,0.041811277792369594,0.6372833805261546,%,,,,,Estavel
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-10-01,108.85515,0.035190000000000055,0.032337817437166905,0.4534077886881427,%,,,,,Estavel
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-11-01,109.31507,0.459920000000011,0.4225064225257258,1.121666728953219,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2025-12-01,109.52957,0.21450000000000102,0.1962218018064732,1.9316936780976457,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-01-01,110.21046,0.6808899999999909,0.6216494778533255,1.9146766601383813,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-02-01,110.90222,0.6917600000000022,0.6276718198980458,2.120923486163573,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-03-01,110.70262,-0.19960000000000377,-0.1799783629218621,0.6353512986061904,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-04-01,111.03679,0.3341700000000003,0.3018627743408331,1.4205498552039009,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-05-01,111.02828,-0.008510000000001128,-0.0076641264575516566,2.154769403404333,%,,,,,Estavel
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-06-01,110.31674,-0.7115399999999994,-0.6408637511091775,1.4479100809482892,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-07-01,109.95302,-0.3637200000000007,-0.3297051743914814,1.350575700624801,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-08-01,110.09121,0.1381900000000087,0.1256809499184275,1.2105137160848711,%,,,,,Alta
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-09-01,109.81718,-0.27403000000001043,-0.24891178868867714,0.9163943820600595,%,,,,,Queda
+24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2026-10-01,109.94936,0.1321800000000053,0.12036368080112769,1.005198192276624,%,,,,,Alta
 24369,desemprego,Taxa de desemprego (PNAD),%,level_pct,monthly,1,2023-12-01,7.4,,,,p.p.,,,,,
 24369,desemprego,Taxa de desemprego (PNAD),%,level_pct,monthly,1,2024-01-01,7.6,0.1999999999999993,0.1999999999999993,,p.p.,,,,,Alta
 24369,desemprego,Taxa de desemprego (PNAD),%,level_pct,monthly,1,2024-02-01,7.8,0.20000000000000018,0.20000000000000018,,p.p.,,,,,Alta
