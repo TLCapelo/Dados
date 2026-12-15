@@ -271,6 +271,1217 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-09,5.6853,-0.08729999999999993,3.0954194320530926,4.183617372182513,%,,5.703038095238095,-0.13953341022641466,Normal,Alta
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-10,5.7344,0.049100000000000144,2.693409742120356,4.918032786885251,%,,5.7101999999999995,0.19470961076964305,Normal,Alta
 1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-11,5.7407,0.006300000000000416,3.238859115922743,5.844718550067296,%,,5.71877619047619,0.18335087728171684,Normal,Alta
+1,dolar_venda,Dólar comercial (venda),R$,price,daily,4,2026-12-14,5.7686,0.027899999999999814,2.066598251884355,6.804169521023518,%,,5.72984,0.3247932795038201,Normal,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2023-12-01,0.74,,,,p.p.,,,,,
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-01-01,0.07,-0.6699999999999999,-0.6699999999999999,,p.p.,,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-02-01,-0.52,-0.5900000000000001,-0.5900000000000001,,p.p.,,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-03-01,-0.47,0.050000000000000044,0.050000000000000044,,p.p.,,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-04-01,0.31,0.78,0.78,,p.p.,,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-05-01,0.89,0.5800000000000001,0.5800000000000001,,p.p.,,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-06-01,0.81,-0.07999999999999996,-0.07999999999999996,,p.p.,,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-07-01,0.61,-0.20000000000000007,-0.20000000000000007,,p.p.,,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-08-01,0.29,-0.32,-0.32,,p.p.,,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-09-01,0.62,0.33,0.33,,p.p.,,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-10-01,1.52,0.9,0.9,,p.p.,,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-11-01,1.3,-0.21999999999999997,-0.21999999999999997,,p.p.,6.325085816419351,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2024-12-01,0.94,-0.3600000000000001,-0.3600000000000001,0.19999999999999996,p.p.,6.536173935967526,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-01-01,0.27,-0.6699999999999999,-0.6699999999999999,0.2,p.p.,6.74909723752839,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-02-01,1.06,0.79,0.79,1.58,p.p.,8.444549324734796,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-03-01,-0.34,-1.4000000000000001,-1.4000000000000001,0.12999999999999995,p.p.,8.586192963961302,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-04-01,0.24,0.5800000000000001,0.5800000000000001,-0.07,p.p.,8.51041753272337,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-05-01,-0.49,-0.73,-0.73,-1.38,p.p.,7.026183454071755,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-06-01,-1.67,-1.18,-1.18,-2.48,p.p.,4.393260778086261,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-07-01,-0.77,0.8999999999999999,0.8999999999999999,-1.38,p.p.,2.9613683233228105,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-08-01,0.36,1.13,1.13,0.07,p.p.,3.0332328739522296,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-09-01,0.42,0.06,0.06,-0.2,p.p.,2.8284361479057996,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-10-01,-0.36,-0.78,-0.78,-1.88,p.p.,0.9242058488705407,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-11-01,0.27,0.63,0.63,-1.03,p.p.,-0.10197314445954397,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2025-12-01,-0.01,-0.28,-0.28,-0.95,p.p.,-1.0421665812810676,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-01-01,0.41,0.42,0.42,0.13999999999999996,p.p.,-0.9039986678610501,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-02-01,-0.73,-1.14,-1.14,-1.79,p.p.,-2.659211832164743,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-03-01,0.52,1.25,1.25,0.8600000000000001,p.p.,-1.8192250990286762,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-04-01,2.73,2.21,2.21,2.49,p.p.,0.6196229606622472,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-05-01,0.84,-1.8900000000000001,-1.8900000000000001,1.33,p.p.,1.9644536162514603,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-06-01,-0.5,-1.3399999999999999,-1.3399999999999999,1.17,p.p.,3.1776989201364847,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-07-01,-1.16,-0.6599999999999999,-0.6599999999999999,-0.3899999999999999,p.p.,2.772183425035668,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-08-01,-0.22,0.94,0.94,-0.58,p.p.,2.178242946891751,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-09-01,1.57,1.79,1.79,1.1500000000000001,p.p.,3.3483781728321116,,,,Alta
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-10-01,1.47,-0.10000000000000009,-0.10000000000000009,1.83,p.p.,5.2464866840352675,,,,Queda
+189,igpm_mensal,IGP-M (variação mensal),% a.m.,monthly_rate,monthly,2,2026-11-01,1.24,-0.22999999999999998,-0.22999999999999998,0.97,p.p.,6.264628621638879,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-11,12.25,,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-12,12.25,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-13,12.25,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-14,11.75,-0.5,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-15,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-16,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-17,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-18,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-19,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-20,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-21,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-22,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-23,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-24,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-25,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-26,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-27,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-28,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-29,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-30,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2023-12-31,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-01,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-02,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-03,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-04,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-05,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-06,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-07,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-08,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-09,11.75,0.0,,,p.p.,,,,,
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-10,11.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-11,11.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-12,11.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-13,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-14,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-15,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-16,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-17,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-18,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-19,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-20,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-21,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-22,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-23,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-24,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-25,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-26,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-27,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-28,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-29,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-30,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-01-31,11.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-01,11.25,-0.5,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-02,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-03,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-04,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-05,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-06,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-07,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-08,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-09,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-10,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-11,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-12,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-13,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-14,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-15,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-16,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-17,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-18,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-19,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-20,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-21,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-22,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-23,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-24,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-25,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-26,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-27,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-28,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-02-29,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-01,11.25,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-02,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-03,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-04,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-05,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-06,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-07,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-08,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-09,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-10,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-11,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-12,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-13,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-14,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-15,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-16,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-17,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-18,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-19,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-20,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-21,10.75,-0.5,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-22,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-23,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-24,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-25,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-26,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-27,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-28,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-29,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-30,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-03-31,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-01,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-02,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-03,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-04,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-05,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-06,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-07,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-08,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-09,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-10,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-11,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-12,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-13,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-14,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-15,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-16,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-17,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-18,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-19,10.75,0.0,-0.5,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-20,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-21,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-22,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-23,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-24,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-25,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-26,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-27,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-28,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-29,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-04-30,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-01,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-02,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-03,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-04,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-05,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-06,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-07,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-08,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-09,10.5,-0.25,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-10,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-11,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-12,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-13,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-14,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-15,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-16,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-17,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-18,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-19,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-20,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-21,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-22,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-23,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-24,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-25,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-26,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-27,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-28,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-29,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-30,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-05-31,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-01,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-02,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-03,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-04,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-05,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-06,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-07,10.5,0.0,-0.25,,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-08,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-09,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-10,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-11,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-12,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-13,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-14,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-15,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-16,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-17,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-18,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-19,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-20,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-21,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-22,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-23,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-24,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-25,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-26,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-27,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-28,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-29,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-06-30,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-01,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-02,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-03,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-04,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-05,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-06,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-07,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-08,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-09,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-10,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-11,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-12,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-13,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-14,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-15,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-16,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-17,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-18,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-19,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-20,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-21,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-22,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-23,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-24,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-25,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-26,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-27,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-28,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-29,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-30,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-07-31,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-01,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-02,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-03,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-04,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-05,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-06,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-07,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-08,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-09,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-10,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-11,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-12,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-13,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-14,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-15,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-16,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-17,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-18,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-19,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-20,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-21,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-22,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-23,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-24,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-25,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-26,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-27,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-28,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-29,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-30,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-08-31,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-01,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-02,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-03,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-04,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-05,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-06,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-07,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-08,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-09,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-10,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-11,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-12,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-13,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-14,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-15,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-16,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-17,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-18,10.5,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-19,10.75,0.25,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-20,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-21,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-22,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-23,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-24,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-25,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-26,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-27,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-28,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-29,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-09-30,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-01,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-02,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-03,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-04,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-05,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-06,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-07,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-08,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-09,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-10,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-11,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-12,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-13,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-14,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-15,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-16,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-17,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-18,10.75,0.0,0.25,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-19,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-20,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-21,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-22,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-23,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-24,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-25,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-26,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-27,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-28,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-29,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-30,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-10-31,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-01,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-02,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-03,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-04,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-05,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-06,10.75,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-07,11.25,0.5,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-08,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-09,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-10,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-11,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-12,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-13,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-14,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-15,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-16,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-17,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-18,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-19,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-20,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-21,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-22,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-23,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-24,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-25,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-26,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-27,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-28,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-29,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-11-30,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-01,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-02,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-03,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-04,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-05,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-06,11.25,0.0,0.5,,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-07,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-08,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-09,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-10,11.25,0.0,0.0,,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-11,11.25,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-12,12.25,1.0,1.0,0.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-13,12.25,0.0,1.0,0.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-14,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-15,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-16,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-17,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-18,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-19,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-20,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-21,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-22,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-23,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-24,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-25,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-26,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-27,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-28,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-29,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-30,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2024-12-31,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-01,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-02,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-03,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-04,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-05,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-06,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-07,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-08,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-09,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-10,12.25,0.0,1.0,0.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-11,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-12,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-13,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-14,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-15,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-16,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-17,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-18,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-19,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-20,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-21,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-22,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-23,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-24,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-25,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-26,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-27,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-28,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-29,12.25,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-30,13.25,1.0,1.0,1.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-01-31,13.25,0.0,1.0,1.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-01,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-02,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-03,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-04,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-05,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-06,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-07,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-08,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-09,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-10,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-11,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-12,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-13,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-14,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-15,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-16,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-17,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-18,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-19,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-20,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-21,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-22,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-23,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-24,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-25,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-26,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-27,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-02-28,13.25,0.0,1.0,2.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-01,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-02,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-03,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-04,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-05,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-06,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-07,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-08,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-09,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-10,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-11,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-12,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-13,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-14,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-15,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-16,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-17,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-18,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-19,13.25,0.0,0.0,2.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-20,14.25,1.0,1.0,3.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-21,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-22,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-23,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-24,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-25,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-26,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-27,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-28,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-29,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-30,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-03-31,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-01,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-02,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-03,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-04,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-05,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-06,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-07,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-08,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-09,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-10,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-11,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-12,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-13,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-14,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-15,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-16,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-17,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-18,14.25,0.0,1.0,3.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-19,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-20,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-21,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-22,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-23,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-24,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-25,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-26,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-27,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-28,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-29,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-04-30,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-01,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-02,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-03,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-04,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-05,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-06,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-07,14.25,0.0,0.0,3.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-08,14.75,0.5,0.5,4.0,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-09,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-10,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-11,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-12,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-13,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-14,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-15,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-16,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-17,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-18,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-19,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-20,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-21,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-22,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-23,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-24,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-25,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-26,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-27,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-28,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-29,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-30,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-05-31,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-01,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-02,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-03,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-04,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-05,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-06,14.75,0.0,0.5,4.25,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-07,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-08,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-09,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-10,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-11,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-12,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-13,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-14,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-15,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-16,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-17,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-18,14.75,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-19,15.0,0.25,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-20,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-21,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-22,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-23,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-24,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-25,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-26,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-27,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-28,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-29,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-06-30,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-01,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-02,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-03,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-04,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-05,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-06,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-07,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-08,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-09,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-10,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-11,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-12,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-13,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-14,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-15,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-16,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-17,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-18,15.0,0.0,0.25,4.5,p.p.,,,,,Alta
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-19,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-20,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-21,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-22,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-23,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-24,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-25,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-26,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-27,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-28,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-29,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-30,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-07-31,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-01,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-02,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-03,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-04,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-05,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-06,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-07,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-08,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-09,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-10,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-11,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-12,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-13,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-14,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-15,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-16,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-17,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-18,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-19,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-20,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-21,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-22,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-23,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-24,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-25,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-26,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-27,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-28,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-29,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-30,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-08-31,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-01,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-02,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-03,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-04,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-05,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-06,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-07,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-08,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-09,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-10,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-11,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-12,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-13,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-14,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-15,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-16,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-17,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-18,15.0,0.0,0.0,4.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-19,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-20,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-21,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-22,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-23,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-24,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-25,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-26,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-27,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-28,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-29,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-09-30,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-01,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-02,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-03,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-04,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-05,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-06,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-07,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-08,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-09,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-10,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-11,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-12,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-13,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-14,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-15,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-16,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-17,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-18,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-19,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-20,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-21,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-22,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-23,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-24,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-25,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-26,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-27,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-28,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-29,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-30,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-10-31,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-01,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-02,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-03,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-04,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-05,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-06,15.0,0.0,0.0,4.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-07,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-08,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-09,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-10,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-11,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-12,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-13,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-14,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-15,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-16,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-17,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-18,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-19,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-20,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-21,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-22,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-23,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-24,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-25,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-26,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-27,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-28,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-29,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-11-30,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-01,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-02,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-03,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-04,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-05,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-06,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-07,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-08,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-09,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-10,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-11,15.0,0.0,0.0,3.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-12,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-13,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-14,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-15,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-16,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-17,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-18,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-19,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-20,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-21,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-22,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-23,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-24,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-25,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-26,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-27,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-28,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-29,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-30,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2025-12-31,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-01,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-02,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-03,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-04,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-05,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-06,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-07,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-08,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-09,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-10,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-11,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-12,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-13,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-14,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-15,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-16,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-17,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-18,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-19,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-20,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-21,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-22,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-23,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-24,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-25,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-26,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-27,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-28,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-29,15.0,0.0,0.0,2.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-30,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-01-31,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-01,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-02,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-03,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-04,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-05,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-06,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-07,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-08,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-09,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-10,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-11,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-12,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-13,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-14,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-15,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-16,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-17,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-18,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-19,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-20,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-21,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-22,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-23,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-24,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-25,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-26,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-27,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-02-28,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-01,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-02,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-03,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-04,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-05,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-06,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-07,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-08,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-09,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-10,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-11,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-12,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-13,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-14,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-15,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-16,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-17,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-18,15.0,0.0,0.0,1.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-19,14.75,-0.25,-0.25,1.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-20,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-21,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-22,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-23,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-24,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-25,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-26,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-27,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-28,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-29,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-30,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-03-31,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-01,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-02,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-03,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-04,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-05,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-06,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-07,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-08,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-09,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-10,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-11,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-12,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-13,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-14,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-15,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-16,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-17,14.75,0.0,-0.25,0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-18,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-19,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-20,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-21,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-22,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-23,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-24,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-25,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-26,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-27,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-28,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-29,14.75,0.0,0.0,0.5,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-04-30,14.5,-0.25,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-01,14.5,0.0,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-02,14.5,0.0,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-03,14.5,0.0,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-04,14.5,0.0,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-05,14.5,0.0,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-06,14.5,0.0,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-07,14.5,0.0,-0.25,0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-08,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-09,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-10,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-11,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-12,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-13,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-14,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-15,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-16,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-17,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-18,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-19,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-20,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-21,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-22,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-23,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-24,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-25,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-26,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-27,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-28,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-29,14.5,0.0,-0.25,-0.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-30,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-05-31,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-01,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-02,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-03,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-04,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-05,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-06,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-07,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-08,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-09,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-10,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-11,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-12,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-13,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-14,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-15,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-16,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-17,14.5,0.0,0.0,-0.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-18,14.25,-0.25,-0.25,-0.5,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-19,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-20,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-21,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-22,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-23,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-24,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-25,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-26,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-27,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-28,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-29,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-06-30,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-01,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-02,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-03,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-04,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-05,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-06,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-07,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-08,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-09,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-10,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-11,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-12,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-13,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-14,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-15,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-16,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-17,14.25,0.0,-0.25,-0.75,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-18,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-19,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-20,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-21,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-22,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-23,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-24,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-25,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-26,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-27,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-28,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-29,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-30,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-07-31,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-01,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-02,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-03,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-04,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-05,14.25,0.0,0.0,-0.75,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-06,14.0,-0.25,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-07,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-08,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-09,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-10,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-11,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-12,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-13,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-14,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-15,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-16,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-17,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-18,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-19,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-20,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-21,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-22,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-23,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-24,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-25,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-26,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-27,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-28,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-29,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-30,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-08-31,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-01,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-02,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-03,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-04,14.0,0.0,-0.25,-1.0,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-05,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-06,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-07,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-08,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-09,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-10,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-11,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-12,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-13,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-14,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-15,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-16,14.0,0.0,0.0,-1.0,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-17,13.75,-0.25,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-18,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-19,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-20,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-21,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-22,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-23,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-24,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-25,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-26,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-27,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-28,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-29,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-09-30,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-01,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-02,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-03,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-04,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-05,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-06,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-07,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-08,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-09,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-10,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-11,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-12,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-13,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-14,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-15,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-16,13.75,0.0,-0.25,-1.25,p.p.,,,,,Queda
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-17,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-18,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-19,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-20,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-21,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-22,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-23,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-24,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-25,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-26,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-27,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-28,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-29,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-30,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-10-31,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-01,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-02,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-03,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-04,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-05,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-06,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-07,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-08,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-09,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-10,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-11,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-12,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-13,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-14,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-15,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-16,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-17,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-18,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-19,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-20,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-21,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-22,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-23,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-24,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-25,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-26,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-27,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-28,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-29,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-11-30,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-01,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-02,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-03,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-04,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-05,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-06,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-07,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-08,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-09,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-10,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-11,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-12,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-13,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-14,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+432,selic_meta,Meta Selic,% a.a.,rate,daily,2,2026-12-15,13.75,0.0,0.0,-1.25,p.p.,,,,,Estavel
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2023-12-01,0.56,,,,p.p.,,,,,
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-01-01,0.42,-0.14000000000000007,-0.14000000000000007,,p.p.,,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-02-01,0.83,0.41,0.41,,p.p.,,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-03-01,0.16,-0.6699999999999999,-0.6699999999999999,,p.p.,,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-04-01,0.38,0.22,0.22,,p.p.,,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-05-01,0.46,0.08000000000000002,0.08000000000000002,,p.p.,,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-06-01,0.21,-0.25,-0.25,,p.p.,,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-07-01,0.38,0.17,0.17,,p.p.,,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-08-01,-0.02,-0.4,-0.4,,p.p.,,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-09-01,0.44,0.46,0.46,,p.p.,,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-10-01,0.56,0.12000000000000005,0.12000000000000005,,p.p.,,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-11-01,0.39,-0.17000000000000004,-0.17000000000000004,,p.p.,4.87301138907088,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2024-12-01,0.52,0.13,0.13,-0.040000000000000036,p.p.,4.831295791859591,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-01-01,0.16,-0.36,-0.36,-0.26,p.p.,4.559874392677332,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-02-01,1.31,1.1500000000000001,1.1500000000000001,0.4800000000000001,p.p.,5.057630414778758,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-03-01,0.56,-0.75,-0.75,0.4,p.p.,5.477189641674851,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-04-01,0.43,-0.13000000000000006,-0.13000000000000006,0.04999999999999999,p.p.,5.52972858849774,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-05-01,0.26,-0.16999999999999998,-0.16999999999999998,-0.2,p.p.,5.319635559255276,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-06-01,0.24,-0.020000000000000018,-0.020000000000000018,0.03,p.p.,5.35116523759851,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-07-01,0.26,0.020000000000000018,0.020000000000000018,-0.12,p.p.,5.225222422012621,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-08-01,-0.11,-0.37,-0.37,-0.09,p.p.,5.130500777503921,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-09-01,0.48,0.59,0.59,0.03999999999999998,p.p.,5.172368758697643,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-10-01,0.09,-0.39,-0.39,-0.4700000000000001,p.p.,4.680811347037062,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-11-01,0.18,0.09,0.09,-0.21000000000000002,p.p.,4.4618356484328325,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2025-12-01,0.33,0.15000000000000002,0.15000000000000002,-0.19,p.p.,4.264384904568952,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-01-01,0.33,0.0,0.0,0.17,p.p.,4.44135121281346,,,,Estavel
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-02-01,0.7,0.36999999999999994,0.36999999999999994,-0.6100000000000001,p.p.,3.812496961112588,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-03-01,0.88,0.18000000000000005,0.18000000000000005,0.31999999999999995,p.p.,4.142846991219562,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-04-01,0.67,-0.20999999999999996,-0.20999999999999996,0.24000000000000005,p.p.,4.39171967147336,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-05-01,0.58,-0.09000000000000008,-0.09000000000000008,0.31999999999999995,p.p.,4.7249068876600075,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-06-01,0.16,-0.41999999999999993,-0.41999999999999993,-0.07999999999999999,p.p.,4.641327552554153,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-07-01,0.07,-0.09,-0.09,-0.19,p.p.,4.44302461783459,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-08-01,-0.32,-0.39,-0.39,-0.21000000000000002,p.p.,4.223452737068278,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-09-01,0.82,1.14,1.14,0.33999999999999997,p.p.,4.576119675071877,,,,Alta
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-10-01,0.14,-0.6799999999999999,-0.6799999999999999,0.05000000000000002,p.p.,4.628360717970881,,,,Queda
+433,ipca_mensal,IPCA (variação mensal),% a.m.,monthly_rate,monthly,2,2026-11-01,0.36,0.21999999999999997,0.21999999999999997,0.18,p.p.,4.8163533804706615,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2023-12-01,11.87,,,,p.p.,,,,,
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-01-01,11.65,-0.21999999999999886,-0.21999999999999886,,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-02-01,11.15,-0.5,-0.5,,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-03-01,11.0,-0.15000000000000036,-0.15000000000000036,,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-04-01,10.65,-0.34999999999999964,-0.34999999999999964,,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-05-01,10.46,-0.1899999999999995,-0.1899999999999995,,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-06-01,10.4,-0.0600000000000005,-0.0600000000000005,,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-07-01,10.4,0.0,0.0,,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-08-01,10.4,0.0,0.0,,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-09-01,10.5,0.09999999999999964,0.09999999999999964,,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-10-01,10.65,0.15000000000000036,0.15000000000000036,,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-11-01,11.04,0.3899999999999988,0.3899999999999988,,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2024-12-01,11.77,0.7300000000000004,0.7300000000000004,-0.09999999999999964,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-01-01,12.24,0.47000000000000064,0.47000000000000064,0.5899999999999999,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-02-01,13.15,0.9100000000000001,0.9100000000000001,2.0,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-03-01,13.57,0.41999999999999993,0.41999999999999993,2.5700000000000003,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-04-01,14.15,0.5800000000000001,0.5800000000000001,3.5,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-05-01,14.55,0.40000000000000036,0.40000000000000036,4.09,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-06-01,14.74,0.1899999999999995,0.1899999999999995,4.34,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-07-01,14.9,0.16000000000000014,0.16000000000000014,4.5,p.p.,,,,,Alta
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-08-01,14.9,0.0,0.0,4.5,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-09-01,14.9,0.0,0.0,4.4,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-10-01,14.9,0.0,0.0,4.25,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-11-01,14.9,0.0,0.0,3.860000000000001,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2025-12-01,14.9,0.0,0.0,3.130000000000001,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-01-01,14.9,0.0,0.0,2.66,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-02-01,14.9,0.0,0.0,1.75,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-03-01,14.8,-0.09999999999999964,-0.09999999999999964,1.2300000000000004,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-04-01,14.64,-0.16000000000000014,-0.16000000000000014,0.4900000000000002,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-05-01,14.4,-0.2400000000000002,-0.2400000000000002,-0.15000000000000036,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-06-01,14.29,-0.11000000000000121,-0.11000000000000121,-0.45000000000000107,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-07-01,14.15,-0.1399999999999988,-0.1399999999999988,-0.75,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-08-01,13.94,-0.21000000000000085,-0.21000000000000085,-0.9600000000000009,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-09-01,13.78,-0.16000000000000014,-0.16000000000000014,-1.120000000000001,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-10-01,13.65,-0.129999999999999,-0.129999999999999,-1.25,p.p.,,,,,Queda
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-11-01,13.65,0.0,0.0,-1.25,p.p.,,,,,Estavel
+4392,cdi_anual,CDI anualizado (média do mês),% a.a.,rate,monthly,2,2026-12-01,13.65,0.0,0.0,-1.25,p.p.,,,,,Estavel
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2023-12-01,60.43,,,,p.p.,,,,,
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-01-01,59.55,-0.8800000000000026,-0.8800000000000026,,p.p.,,,,,Queda
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-02-01,60.32,0.7700000000000031,0.7700000000000031,,p.p.,,,,,Alta
@@ -282,30 +1493,66 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-08-01,61.08,0.1700000000000017,0.1700000000000017,,p.p.,,,,,Alta
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-09-01,61.46,0.38000000000000256,0.38000000000000256,,p.p.,,,,,Alta
 4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-10-01,61.12,-0.3400000000000034,-0.3400000000000034,,p.p.,,,,,Queda
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-11-01,60.99,-0.12999999999999545,-0.12999999999999545,,p.p.,,,,,Queda
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-12-01,61.3,0.30999999999999517,0.30999999999999517,0.8699999999999974,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-01-01,60.96,-0.3399999999999963,-0.3399999999999963,1.4100000000000037,p.p.,,,,,Queda
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-02-01,61.13,0.1700000000000017,0.1700000000000017,0.8100000000000023,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-03-01,61.3,0.1699999999999946,0.1699999999999946,0.7099999999999937,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-04-01,61.25,-0.04999999999999716,-0.04999999999999716,0.7000000000000028,p.p.,,,,,Queda
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-05-01,61.71,0.46000000000000085,0.46000000000000085,0.480000000000004,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-06-01,62.6,0.8900000000000006,0.8900000000000006,1.3200000000000003,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-07-01,63.41,0.8099999999999952,0.8099999999999952,2.5,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-08-01,64.05,0.6400000000000006,0.6400000000000006,2.969999999999999,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-09-01,64.57,0.519999999999996,0.519999999999996,3.1099999999999923,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-10-01,64.69,0.12000000000000455,0.12000000000000455,3.5700000000000003,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-11-01,65.18,0.4900000000000091,0.4900000000000091,4.190000000000005,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-12-01,65.24,0.05999999999998806,0.05999999999998806,3.9399999999999977,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-01-01,64.94,-0.29999999999999716,-0.29999999999999716,3.979999999999997,p.p.,,,,,Queda
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-02-01,65.46,0.519999999999996,0.519999999999996,4.329999999999991,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-03-01,66.67,1.210000000000008,1.210000000000008,5.3700000000000045,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-04-01,67.13,0.45999999999999375,0.45999999999999375,5.8799999999999955,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-05-01,67.89,0.7600000000000051,0.7600000000000051,6.18,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-06-01,68.49,0.5999999999999943,0.5999999999999943,5.8899999999999935,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-07-01,69.11,0.6200000000000045,0.6200000000000045,5.700000000000003,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-08-01,69.32,0.20999999999999375,0.20999999999999375,5.269999999999996,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-09-01,70.0,0.6800000000000068,0.6800000000000068,5.430000000000007,p.p.,,,,,Alta
-4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-10-01,69.7,-0.29999999999999716,-0.29999999999999716,5.010000000000005,p.p.,,,,,Queda
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-11-01,61.0,-0.11999999999999744,-0.11999999999999744,,p.p.,,,,,Queda
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2024-12-01,61.3,0.29999999999999716,0.29999999999999716,0.8699999999999974,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-01-01,60.93,-0.36999999999999744,-0.36999999999999744,1.3800000000000026,p.p.,,,,,Queda
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-02-01,61.05,0.11999999999999744,0.11999999999999744,0.7299999999999969,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-03-01,61.18,0.13000000000000256,0.13000000000000256,0.5899999999999963,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-04-01,61.12,-0.060000000000002274,-0.060000000000002274,0.5700000000000003,p.p.,,,,,Queda
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-05-01,61.57,0.45000000000000284,0.45000000000000284,0.3400000000000034,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-06-01,62.44,0.8699999999999974,0.8699999999999974,1.1599999999999966,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-07-01,63.22,0.7800000000000011,0.7800000000000011,2.3100000000000023,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-08-01,63.81,0.5900000000000034,0.5900000000000034,2.730000000000004,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-09-01,64.28,0.46999999999999886,0.46999999999999886,2.8200000000000003,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-10-01,64.35,0.06999999999999318,0.06999999999999318,3.229999999999997,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-11-01,64.81,0.46000000000000796,0.46000000000000796,3.8100000000000023,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2025-12-01,64.84,0.030000000000001137,0.030000000000001137,3.5400000000000063,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-01-01,64.53,-0.3100000000000023,-0.3100000000000023,3.6000000000000014,p.p.,,,,,Queda
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-02-01,65.04,0.5100000000000051,0.5100000000000051,3.990000000000009,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-03-01,66.24,1.1999999999999886,1.1999999999999886,5.059999999999995,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-04-01,66.68,0.44000000000001194,0.44000000000001194,5.560000000000009,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-05-01,67.42,0.7399999999999949,0.7399999999999949,5.850000000000001,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-06-01,68.01,0.5900000000000034,0.5900000000000034,5.570000000000007,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-07-01,68.63,0.6199999999999903,0.6199999999999903,5.409999999999997,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-08-01,68.87,0.2400000000000091,0.2400000000000091,5.060000000000002,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-09-01,69.59,0.7199999999999989,0.7199999999999989,5.310000000000002,p.p.,,,,,Alta
+4513,divida_liquida,Dívida líquida do setor público,% do PIB,level_pct,monthly,1,2026-10-01,69.34,-0.25,-0.25,4.990000000000009,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2023-12-01,4.62,,,,p.p.,,,,,
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-01-01,4.51,-0.11000000000000032,-0.11000000000000032,,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-02-01,4.5,-0.009999999999999787,-0.009999999999999787,,p.p.,,,,,Estavel
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-03-01,3.93,-0.5699999999999998,-0.5699999999999998,,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-04-01,3.69,-0.2400000000000002,-0.2400000000000002,,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-05-01,3.93,0.2400000000000002,0.2400000000000002,,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-06-01,4.23,0.30000000000000027,0.30000000000000027,,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-07-01,4.5,0.2699999999999996,0.2699999999999996,,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-08-01,4.24,-0.2599999999999998,-0.2599999999999998,,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-09-01,4.42,0.17999999999999972,0.17999999999999972,,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-10-01,4.76,0.33999999999999986,0.33999999999999986,,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-11-01,4.87,0.11000000000000032,0.11000000000000032,,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2024-12-01,4.83,-0.040000000000000036,-0.040000000000000036,0.20999999999999996,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-01-01,4.56,-0.27000000000000046,-0.27000000000000046,0.04999999999999982,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-02-01,5.06,0.5,0.5,0.5599999999999996,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-03-01,5.48,0.4200000000000008,0.4200000000000008,1.5500000000000003,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-04-01,5.53,0.04999999999999982,0.04999999999999982,1.8400000000000003,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-05-01,5.32,-0.20999999999999996,-0.20999999999999996,1.3900000000000001,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-06-01,5.35,0.02999999999999936,0.02999999999999936,1.1199999999999992,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-07-01,5.23,-0.11999999999999922,-0.11999999999999922,0.7300000000000004,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-08-01,5.13,-0.10000000000000053,-0.10000000000000053,0.8899999999999997,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-09-01,5.17,0.040000000000000036,0.040000000000000036,0.75,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-10-01,4.68,-0.4900000000000002,-0.4900000000000002,-0.08000000000000007,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-11-01,4.46,-0.21999999999999975,-0.21999999999999975,-0.41000000000000014,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2025-12-01,4.26,-0.20000000000000018,-0.20000000000000018,-0.5700000000000003,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-01-01,4.44,0.1800000000000006,0.1800000000000006,-0.11999999999999922,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-02-01,3.81,-0.6300000000000003,-0.6300000000000003,-1.2499999999999996,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-03-01,4.14,0.3299999999999996,0.3299999999999996,-1.3400000000000007,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-04-01,4.39,0.25,0.25,-1.1400000000000006,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-05-01,4.72,0.33000000000000007,0.33000000000000007,-0.6000000000000005,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-06-01,4.64,-0.08000000000000007,-0.08000000000000007,-0.71,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-07-01,4.44,-0.1999999999999993,-0.1999999999999993,-0.79,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-08-01,4.22,-0.22000000000000064,-0.22000000000000064,-0.9100000000000001,p.p.,,,,,Queda
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-09-01,4.58,0.3600000000000003,0.3600000000000003,-0.5899999999999999,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-10-01,4.63,0.04999999999999982,0.04999999999999982,-0.04999999999999982,p.p.,,,,,Alta
+13522,ipca_12m,IPCA acumulado em 12 meses,% em 12 meses,rate,monthly,2,2026-11-01,4.82,0.1900000000000004,0.1900000000000004,0.3600000000000003,p.p.,,,,,Alta
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2025-11-10,358906.0,,,,%,,,,Normal,
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2025-11-11,359228.0,322.0,,,%,,,,Normal,
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2025-11-12,359916.0,688.0,,,%,,,,Normal,
@@ -577,6 +1824,42 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-08,359067.0,294.0,-2.268632179465546,-0.2189770879937769,%,,362148.38095238095,-1.050296363479119,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-09,359397.0,330.0,-2.317332702766617,-0.18746250749850368,%,,361742.38095238095,-0.8774039119915668,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-10,356843.0,-2554.0,-2.588146012819248,-0.8816250343733789,%,,361290.90476190473,-1.6713852614538234,Normal,Queda
+13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-11,357161.0,318.0,-2.3747502384863672,-1.1849691791812833,%,,360877.1904761905,-1.4339456080793318,Normal,Queda
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-12-01,73.83,,,,p.p.,,,,,
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-01-01,74.47,0.6400000000000006,0.6400000000000006,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-02-01,74.81,0.3400000000000034,0.3400000000000034,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-03-01,75.02,0.20999999999999375,0.20999999999999375,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-04-01,75.15,0.13000000000000966,0.13000000000000966,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-05-01,75.67,0.519999999999996,0.519999999999996,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-06-01,76.68,1.0100000000000051,1.0100000000000051,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-07-01,77.21,0.5299999999999869,0.5299999999999869,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-08-01,77.35,0.14000000000000057,0.14000000000000057,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-09-01,77.09,-0.2599999999999909,-0.2599999999999909,,p.p.,,,,,Queda
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-10-01,77.39,0.29999999999999716,0.29999999999999716,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-11-01,77.51,0.12000000000000455,0.12000000000000455,,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-12-01,76.27,-1.240000000000009,-1.240000000000009,2.4399999999999977,p.p.,,,,,Queda
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-01-01,75.43,-0.8399999999999892,-0.8399999999999892,0.960000000000008,p.p.,,,,,Queda
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-02-01,75.68,0.25,0.25,0.8700000000000045,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-03-01,75.4,-0.28000000000000114,-0.28000000000000114,0.38000000000000966,p.p.,,,,,Queda
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-04-01,75.46,0.05999999999998806,0.05999999999998806,0.30999999999998806,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-05-01,75.57,0.10999999999999943,0.10999999999999943,-0.10000000000000853,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-06-01,76.11,0.5400000000000063,0.5400000000000063,-0.5700000000000074,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-07-01,76.94,0.8299999999999983,0.8299999999999983,-0.269999999999996,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-08-01,77.03,0.09000000000000341,0.09000000000000341,-0.3199999999999932,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-09-01,77.49,0.45999999999999375,0.45999999999999375,0.3999999999999915,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-10-01,77.89,0.4000000000000057,0.4000000000000057,0.5,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-11-01,78.5,0.6099999999999994,0.6099999999999994,0.9899999999999949,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2025-12-01,78.16,-0.3400000000000034,-0.3400000000000034,1.8900000000000006,p.p.,,,,,Queda
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-01-01,78.2,0.04000000000000625,0.04000000000000625,2.769999999999996,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-02-01,78.62,0.4200000000000017,0.4200000000000017,2.9399999999999977,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-03-01,79.36,0.7399999999999949,0.7399999999999949,3.9599999999999937,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-04-01,79.56,0.20000000000000284,0.20000000000000284,4.1000000000000085,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-05-01,80.49,0.9299999999999926,0.9299999999999926,4.920000000000002,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-06-01,81.38,0.8900000000000006,0.8900000000000006,5.269999999999996,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-07-01,81.97,0.5900000000000034,0.5900000000000034,5.030000000000001,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-08-01,82.39,0.4200000000000017,0.4200000000000017,5.359999999999999,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-09-01,82.46,0.06999999999999318,0.06999999999999318,4.969999999999999,p.p.,,,,,Alta
+13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2026-10-01,83.28,0.8200000000000074,0.8200000000000074,5.390000000000001,p.p.,,,,,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2025-11-10,6.1391,,,,%,,,,Normal,
 21620,euro_venda,Euro (venda),R$,price,daily,4,2025-11-11,6.1127,-0.026399999999999757,,,%,,,,Normal,
 21620,euro_venda,Euro (venda),R$,price,daily,4,2025-11-12,6.1303,0.017599999999999838,,,%,,,,Normal,
@@ -849,6 +2132,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-09,6.185,-0.09210000000000029,0.19601807902280832,-2.5170614843885497,%,,6.243380952380952,-0.4011696708691981,Normal,Alta
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-10,6.1816,-0.0033999999999991815,-0.7848487280314509,-2.8325316734257533,%,,6.2410523809523815,-0.4068368960964947,Normal,Queda
 21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-11,6.1901,0.00849999999999973,0.3355269556196694,-2.90648429902437,%,,6.242038095238095,-0.356485380452248,Normal,Alta
+21620,euro_venda,Euro (venda),R$,price,daily,4,2026-12-14,6.1943,0.0041999999999999815,-0.606537122318318,-2.2842359325456307,%,,6.241645,-0.3162550807613994,Normal,Queda
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2023-12-01,104.95908,,,,%,,,,,
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-01-01,104.48547,-0.47360999999999365,-0.4512329948013982,,%,,,,,Queda
 24364,ibc_br,IBC-Br (atividade econômica),índice,index,monthly,1,2024-02-01,104.64147,0.1559999999999917,0.1493030562048414,,%,,,,,Alta
