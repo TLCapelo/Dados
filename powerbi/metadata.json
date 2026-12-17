@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:42:04.994956",
+  "generated_at": "2026-12-17T19:38:00.078663",
   "source": "data-pipeline-estudo",
   "tables": {
     "clima_diario": {
@@ -67,13 +67,13 @@
         }
       ],
       "date_range": {
-        "min": "2026-12-17 12:40:19.424747",
-        "max": "2026-12-17 12:40:19.424747"
+        "min": "2026-12-17 19:36:54.439562",
+        "max": "2026-12-17 19:36:54.439562"
       }
     },
     "crypto_historico": {
       "name": "crypto_historico",
-      "row_count": 120,
+      "row_count": 210,
       "column_count": 7,
       "columns": [
         {
@@ -86,17 +86,17 @@
             "binancecoin",
             "binancecoin"
           ],
-          "unique_count": 4
+          "unique_count": 7
         }
       ],
       "date_range": {
         "min": "2026-11-18 00:00:00",
-        "max": "2026-12-17 12:40:10"
+        "max": "2026-12-17 19:36:00"
       }
     },
     "economia_diario": {
       "name": "economia_diario",
-      "row_count": 2204,
+      "row_count": 2207,
       "column_count": 18,
       "columns": [
         {
