@@ -1,53 +1,7 @@
 {
-  "generated_at": "2026-12-19T21:02:14.928552",
+  "generated_at": "2026-12-19T23:52:58.119370",
   "source": "data-pipeline-estudo",
   "tables": {
-    "clima_diario": {
-      "name": "clima_diario",
-      "row_count": 30,
-      "column_count": 30,
-      "columns": [
-        {
-          "name": "city",
-          "type": "object",
-          "nullable": "False",
-          "null_percentage": 0.0,
-          "sample_values": [
-            "Manaus",
-            "Manaus",
-            "Manaus"
-          ],
-          "unique_count": 10
-        }
-      ],
-      "date_range": {
-        "min": "2026-12-18 00:00:00",
-        "max": "2026-12-20 00:00:00"
-      }
-    },
-    "clima_horario": {
-      "name": "clima_horario",
-      "row_count": 720,
-      "column_count": 22,
-      "columns": [
-        {
-          "name": "city",
-          "type": "object",
-          "nullable": "False",
-          "null_percentage": 0.0,
-          "sample_values": [
-            "Manaus",
-            "Manaus",
-            "Manaus"
-          ],
-          "unique_count": 10
-        }
-      ],
-      "date_range": {
-        "min": "2026-12-18 00:00:00",
-        "max": "2026-12-20 23:00:00"
-      }
-    },
     "crypto_market": {
       "name": "crypto_market",
       "row_count": 14,
@@ -67,8 +21,8 @@
         }
       ],
       "date_range": {
-        "min": "2026-12-19 21:00:34.693313",
-        "max": "2026-12-19 21:00:34.693313"
+        "min": "2026-12-19 23:51:11.174259",
+        "max": "2026-12-19 23:51:11.174259"
       }
     },
     "crypto_historico": {
@@ -82,16 +36,16 @@
           "nullable": "False",
           "null_percentage": 0.0,
           "sample_values": [
-            "binancecoin",
-            "binancecoin",
-            "binancecoin"
+            "bitcoin",
+            "bitcoin",
+            "bitcoin"
           ],
           "unique_count": 4
         }
       ],
       "date_range": {
         "min": "2026-11-20 00:00:00",
-        "max": "2026-12-19 21:00:40"
+        "max": "2026-12-19 23:51:20"
       }
     },
     "economia_diario": {
