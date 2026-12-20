@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T23:52:58.119370",
+  "generated_at": "2026-12-20T04:21:12.599867",
   "source": "data-pipeline-estudo",
   "tables": {
+    "clima_diario": {
+      "name": "clima_diario",
+      "row_count": 30,
+      "column_count": 30,
+      "columns": [
+        {
+          "name": "city",
+          "type": "object",
+          "nullable": "False",
+          "null_percentage": 0.0,
+          "sample_values": [
+            "Manaus",
+            "Manaus",
+            "Manaus"
+          ],
+          "unique_count": 10
+        }
+      ],
+      "date_range": {
+        "min": "2026-12-19 00:00:00",
+        "max": "2026-12-21 00:00:00"
+      }
+    },
+    "clima_horario": {
+      "name": "clima_horario",
+      "row_count": 720,
+      "column_count": 22,
+      "columns": [
+        {
+          "name": "city",
+          "type": "object",
+          "nullable": "False",
+          "null_percentage": 0.0,
+          "sample_values": [
+            "Manaus",
+            "Manaus",
+            "Manaus"
+          ],
+          "unique_count": 10
+        }
+      ],
+      "date_range": {
+        "min": "2026-12-19 00:00:00",
+        "max": "2026-12-21 23:00:00"
+      }
+    },
     "crypto_market": {
       "name": "crypto_market",
       "row_count": 14,
@@ -21,8 +67,8 @@
         }
       ],
       "date_range": {
-        "min": "2026-12-19 23:51:11.174259",
-        "max": "2026-12-19 23:51:11.174259"
+        "min": "2026-12-20 04:19:20.008048",
+        "max": "2026-12-20 04:19:20.008048"
       }
     },
     "crypto_historico": {
@@ -44,13 +90,13 @@
         }
       ],
       "date_range": {
-        "min": "2026-11-20 00:00:00",
-        "max": "2026-12-19 23:51:20"
+        "min": "2026-11-21 00:00:00",
+        "max": "2026-12-20 04:19:10"
       }
     },
     "economia_diario": {
       "name": "economia_diario",
-      "row_count": 2204,
+      "row_count": 2201,
       "column_count": 18,
       "columns": [
         {
