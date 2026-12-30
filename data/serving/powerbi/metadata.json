@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:56:00.089948",
+  "generated_at": "2026-12-30T21:09:45.793465",
   "source": "data-pipeline-estudo",
   "tables": {
     "clima_diario": {
@@ -67,8 +67,8 @@
         }
       ],
       "date_range": {
-        "min": "2026-12-30 13:53:31.251333",
-        "max": "2026-12-30 13:53:31.251333"
+        "min": "2026-12-30 21:08:05.996329",
+        "max": "2026-12-30 21:08:05.996329"
       }
     },
     "crypto_historico": {
@@ -91,12 +91,12 @@
       ],
       "date_range": {
         "min": "2026-12-01 00:00:00",
-        "max": "2026-12-30 13:53:30"
+        "max": "2026-12-30 21:07:10"
       }
     },
     "economia_diario": {
       "name": "economia_diario",
-      "row_count": 1936,
+      "row_count": 2211,
       "column_count": 18,
       "columns": [
         {
@@ -109,7 +109,7 @@
             1,
             1
           ],
-          "unique_count": 11
+          "unique_count": 12
         }
       ],
       "date_range": {
