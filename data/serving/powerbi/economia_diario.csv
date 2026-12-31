@@ -1827,6 +1827,7 @@ series_code,series_name,series_description,unit,kind,frequency,decimals,date,val
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-24,356002.0,678.0,-1.6305474118755603,-1.5061724296298706,%,,357966.2727272727,-0.9119608691398278,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-28,355828.0,-174.0,-1.7871781354280802,-1.574735630848556,%,,357232.55,-0.9875400948465277,Normal,Queda
 13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-29,355482.0,-346.0,-1.88267831069574,-1.390314401904058,%,,357149.1904761905,-1.1594391521216678,Normal,Queda
+13621,reservas,Reservas internacionais,US$ milhões,stock,daily,0,2026-12-30,355228.0,-254.0,-1.2698827394336254,-0.9579996877300156,%,,356931.61904761905,-1.2518701819681657,Normal,Queda
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2023-12-01,73.83,,,,p.p.,,,,,
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-01-01,74.47,0.6400000000000006,0.6400000000000006,,p.p.,,,,,Alta
 13762,divida_bruta,Dívida bruta do governo geral,% do PIB,level_pct,monthly,1,2024-02-01,74.81,0.3400000000000034,0.3400000000000034,,p.p.,,,,,Alta
