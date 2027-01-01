@@ -1,53 +1,7 @@
 {
-  "generated_at": "2027-01-01T14:52:16.438942",
+  "generated_at": "2027-01-01T21:41:08.872850",
   "source": "data-pipeline-estudo",
   "tables": {
-    "clima_diario": {
-      "name": "clima_diario",
-      "row_count": 30,
-      "column_count": 30,
-      "columns": [
-        {
-          "name": "city",
-          "type": "object",
-          "nullable": "False",
-          "null_percentage": 0.0,
-          "sample_values": [
-            "Manaus",
-            "Manaus",
-            "Manaus"
-          ],
-          "unique_count": 10
-        }
-      ],
-      "date_range": {
-        "min": "2026-12-31 00:00:00",
-        "max": "2027-01-02 00:00:00"
-      }
-    },
-    "clima_horario": {
-      "name": "clima_horario",
-      "row_count": 720,
-      "column_count": 22,
-      "columns": [
-        {
-          "name": "city",
-          "type": "object",
-          "nullable": "False",
-          "null_percentage": 0.0,
-          "sample_values": [
-            "Manaus",
-            "Manaus",
-            "Manaus"
-          ],
-          "unique_count": 10
-        }
-      ],
-      "date_range": {
-        "min": "2026-12-31 00:00:00",
-        "max": "2027-01-02 23:00:00"
-      }
-    },
     "crypto_market": {
       "name": "crypto_market",
       "row_count": 14,
@@ -67,13 +21,13 @@
         }
       ],
       "date_range": {
-        "min": "2027-01-01 14:50:51.137203",
-        "max": "2027-01-01 14:50:51.137203"
+        "min": "2027-01-01 21:39:25.021084",
+        "max": "2027-01-01 21:39:25.021084"
       }
     },
     "crypto_historico": {
       "name": "crypto_historico",
-      "row_count": 150,
+      "row_count": 120,
       "column_count": 7,
       "columns": [
         {
@@ -86,12 +40,12 @@
             "binancecoin",
             "binancecoin"
           ],
-          "unique_count": 5
+          "unique_count": 4
         }
       ],
       "date_range": {
         "min": "2026-12-03 00:00:00",
-        "max": "2027-01-01 14:50:10"
+        "max": "2027-01-01 21:39:30"
       }
     },
     "economia_diario": {
